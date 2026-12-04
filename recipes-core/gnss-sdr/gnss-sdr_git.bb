@@ -3,7 +3,7 @@ AUTHOR = "Carles Fernandez-Prades <carles.fernandez@cttc.es>"
 HOMEPAGE = "https://gnss-sdr.org"
 LICENSE = "GPLv3"
 LIC_FILES_CHKSUM = "file://COPYING;md5=31f43bdb1ab7b19dae6e891241ca0568"
-PR = "r7"
+PR = "r8"
 
 DEPENDS = "armadillo boost gflags git git-native glog gnsstk gnuplot gnuradio gnutls \
      googletest libpcap matio pkgconfig protobuf protobuf-native \
@@ -45,9 +45,9 @@ EXTRA_OECMAKE += " \
      -DENABLE_GNSS_SIM_INSTALL=OFF \
 "
 
-PV = "0.0.21.git"
+PV = "0.0.22.git"
 
-SRCREV = "89a2004d2606ed8210fd62a28853f6afda057955"
+SRCREV = "f2dbdcecf9a3ba6030d445bf54bca6200ff9f116"
 
 # Make it easy to test against branches
 GIT_BRANCH = "next"
